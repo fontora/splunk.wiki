@@ -1,2 +1,2 @@
 Welcome to the splunk wiki!
-Install Guide
+[Core Install Guide](Core Install Guide)
